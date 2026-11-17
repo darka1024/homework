@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.Design;
+﻿
 
 string text = "10 20 30 20 40";
 List<int> nums = text.Split(" ").Select(int.Parse).ToList();
